@@ -1,4 +1,4 @@
-# Unfound Dinamic — Descargas
+# Unfound Dinamic
 
 Descarga oficial de **Unfound Dinamic** para Windows.
 
